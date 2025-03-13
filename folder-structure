@@ -1,0 +1,24 @@
+/project-repo
+│-- /src
+│   ├── /backend
+│   ├── /frontend
+│-- /docs
+│   ├── design.md
+│   ├── api.md
+│-- /assets
+│   ├── /img
+│   ├── /graphics
+│-- /config
+│-- /tests
+│-- /scripts
+│-- /database
+│-- /logs
+│-- /public
+│-- /vendor
+│-- /bin
+│-- .gitignore
+│-- README.md
+│-- LICENSE
+│-- CONTRIBUTING.md
+│-- CODE_OF_CONDUCT.md
+│-- CHANGELOG.md
