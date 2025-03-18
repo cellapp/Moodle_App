@@ -52,20 +52,20 @@ As part of this MVP (Minimum Viable Product), the development team should delive
 📅 Start Date: March 17, 2025
 
 **📌 Evaluation Criteria**
-🔹 Code quality & best practices
-🔹 UX/UI design & user experience
-🔹 Communication & responsiveness
-🔹 Project management & ability to meet deadlines
+✔ Code quality & best practices
+✔ UX/UI design & user experience
+✔ Communication & responsiveness
+✔ Project management & ability to meet deadlines
 
 **📌 Code Repository & Collaboration**
-🔹 GitHub Repository: The project will be hosted on GITGI’s GitHub for transparency and tracking.
-🔹 Developer Contributions: All developers must push code regularly to GitHub.
-🔹 Code Review & Feedback: The GITGI team will review commits and provide ongoing feedback.
+✔ GitHub Repository: The project will be hosted on GITGI’s GitHub for transparency and tracking.
+✔ Developer Contributions: All developers must push code regularly to GitHub.
+✔ Code Review & Feedback: The GITGI team will review commits and provide ongoing feedback.
 
 **📌 Deliverables & Progress Tracking**
-✅ Biweekly Demo Meetings: Each developer must present progress updates.
-✅ Regular Code Commits: Frequent pushes to GitHub to track development.
-✅ Final MVP Submission: Ready for testing and evaluation at the end of 8 weeks.
+✔ Biweekly Demo Meetings: Each developer must present progress updates.
+✔ Regular Code Commits: Frequent pushes to GitHub to track development.
+✔ Final MVP Submission: Ready for testing and evaluation at the end of 8 weeks.
 
 **📩 Contact & Support**
 
