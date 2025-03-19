@@ -3,6 +3,28 @@
 │   ├── /backend
 │   ├── /frontend
 │   |   ├──mobile_app
+|   |   |   │-- android
+            │-- ios
+            │-- lib/
+            │   ├── main.dart
+            │   ├── core/
+            │   │   ├── utils/
+            │   ├── data/
+            │   │   ├── data_sources
+            │   │   ├── models
+            |   |   ├── repositories
+            │   ├── domain/
+            │   │   ├── repositories/
+            │   │   ├── usecase/
+            │   │   ├── entities
+            │   ├── presentation/
+            │   │   ├── blocs/
+            │   │   ├── components/
+            │   │   ├── pages/
+            │-- test/
+            │   ├── domain/usecase
+            │-- pubspec.yaml
+            │-- README.md
 │-- /docs
 │   ├── design.md
 │   ├── api.md
