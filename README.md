@@ -71,4 +71,4 @@ As part of this MVP (Minimum Viable Product), the development team should delive
 
 For questions, clarifications, or support, please reach out via GitHub Issues or email at gitgiinco@gmail.com.
 
-📌 Let’s build an innovative and effective education platform together! 🚀
+📌 Let’s build an innovative and effective education platform together! 
