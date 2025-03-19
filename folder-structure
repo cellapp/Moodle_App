@@ -2,20 +2,14 @@
 │-- /src
 │   ├── /backend
 │   ├── /frontend
+│   |   ├──mobile_app
 │-- /docs
 │   ├── design.md
 │   ├── api.md
 │-- /assets
 │   ├── /img
 │   ├── /graphics
-│-- /config
-│-- /tests
 │-- /scripts
-│-- /database
-│-- /logs
-│-- /public
-│-- /vendor
-│-- /bin
 │-- .gitignore
 │-- README.md
 │-- LICENSE
